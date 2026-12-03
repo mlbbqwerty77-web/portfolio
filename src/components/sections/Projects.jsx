@@ -55,7 +55,7 @@ export default function Projects() {
         number="04"
         label="PROJECTS"
         title="Selected Projects"
-        description="Applications and systems demonstrating my experience across frontend development, backend engineering, automation, and system architecture."
+        description="New projects will be added here soon."
       />
       <div className="project-grid">
         {projects.map((project, i) => (

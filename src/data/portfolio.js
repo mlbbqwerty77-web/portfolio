@@ -41,58 +41,7 @@ export const experience = [
     ],
   },
 ];
-export const projects = [
-  {
-    name: "Business Intelligence & Automation Platform",
-    category: "SAAS / BUSINESS AUTOMATION",
-    description:
-      "A multi-tenant platform for business discovery, data processing, automated outreach, and AI-powered communication workflows.",
-    technologies: [
-      "Next.js",
-      "Node.js",
-      "TypeScript",
-      "Redis",
-      "BullMQ",
-      "MongoDB",
-      "Telnyx",
-      "WebSockets",
-      "Stripe",
-    ],
-    icon: "layers",
-  },
-  {
-    name: "Instagram Scraping Infrastructure",
-    category: "BACKEND / DATA ENGINEERING",
-    description:
-      "A concurrent data extraction system with background workers, proxy management, session handling, retry mechanisms, and automated task processing.",
-    technologies: ["Python", "FastAPI", "MongoDB", "Redis"],
-    icon: "database",
-  },
-  {
-    name: "E-Commerce Platform",
-    category: "FULL-STACK DEVELOPMENT",
-    description:
-      "An e-commerce application featuring product management, authentication, payment processing, order management, and real-time customer support.",
-    technologies: ["React", "Node.js", "Stripe", "WebSockets"],
-    icon: "store",
-  },
-  {
-    name: "Job Recruitment Platform",
-    category: "FULL-STACK DEVELOPMENT",
-    description:
-      "A recruitment platform supporting recruiter and applicant accounts, job listings, applicant profiles, application management, and recruitment workflows.",
-    technologies: [],
-    icon: "users",
-  },
-  {
-    name: "Theoretical Examination Platform",
-    category: "EDUCATIONAL SOFTWARE",
-    description:
-      "An interactive examination application featuring multimedia questions, audio explanations, saved questions, and examination workflows.",
-    technologies: [],
-    icon: "book",
-  },
-];
+export const projects = [];
 export const skills = [
   [
     "Frontend",
