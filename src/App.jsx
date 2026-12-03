@@ -78,7 +78,7 @@ export default function App() {
       <main id="main" className="main">
         <div className="content">
           <Overview />
-          <About />
+          <About theme={theme} />
           <Background />
           <Skills />
           <Experience />

@@ -1050,3 +1050,8 @@ summary:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+.github-calendar {
+  margin: 20px 0;
+  overflow-x: auto;
+}
