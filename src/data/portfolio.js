@@ -73,6 +73,24 @@ export const projects = [
     image: "images/vip shop.png",
     github: "https://github.com/mlbbqwerty77-web/VIP-Shop",
   },
+  {
+    name: "PizzaHub — Restaurant & Food Ordering Website",
+    category: "Frontend Development",
+    description: "A dark-themed restaurant website showcasing a pizza menu and an online ordering interface.",
+    features: ["Restaurant landing page and pizza menu", "Product cards and shopping cart interface", "Responsive layout"],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Tailwind CSS"],
+    icon: "store",
+    image: "images/pizzahub.jpeg",
+  },
+  {
+    name: "IPH Store — Apple Products E-Commerce Website",
+    category: "Frontend Development",
+    description: "A responsive Apple product storefront with a searchable catalog, configurable products, cart management, and a simulated client-side checkout.",
+    features: ["Product search, category filters, and quick views", "Color and storage options with dynamic pricing", "Shopping cart and simulated checkout"],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Tailwind CSS", "Font Awesome"],
+    icon: "store",
+    image: "images/apple.png",
+  },
 ];
 export const skills = [
   [
