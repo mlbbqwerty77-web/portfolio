@@ -1,5 +1,5 @@
 export const personal = {
-  name: "Giorgi Apridonidze",
+  name: "Jeko Mukbaniani",
   github: "https://github.com/Apridonidze",
   email: "",
   linkedin: "",

@@ -18,7 +18,7 @@ export default function Overview() {
         <h1>
           Hi <span className="wave">👋</span>
           <br />
-          I’m <span className="name">Giorgi Apridonidze.</span>
+          I’m <span className="name">Jeko Mukbaniani.</span>
         </h1>
         <div className="hero-rule" />
         <div className="hero-role">

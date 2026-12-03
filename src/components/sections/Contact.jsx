@@ -59,7 +59,7 @@ export default function Contact() {
         </div>
       </div>
       <footer className="page-footer">
-        <span>© {new Date().getFullYear()} GIORGI APRIDONIDZE</span>
+        <span>© {new Date().getFullYear()} JEKO MUKBANIANI</span>
         <a href="#overview">BACK TO TOP ↑</a>
       </footer>
     </section>

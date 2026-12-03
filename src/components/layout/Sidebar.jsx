@@ -47,10 +47,10 @@ export default function Sidebar({
           <a
             href="#overview"
             className="logo"
-            aria-label="Giorgi Apridonidze home"
+            aria-label="Jeko Mukbaniani home"
             onClick={() => setOpen(false)}
           >
-            g<span>.</span>
+            j<span>.</span>
           </a>
           <button
             className="icon-button collapse-button"
