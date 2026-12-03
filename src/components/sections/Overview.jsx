@@ -15,18 +15,20 @@ export default function Overview() {
         <div className="location">
           <MapPin size={14} /> GEORGIA <span>·</span> UTC +4:00
         </div>
-        <img
-          className="hero-portrait"
-          src={`${import.meta.env.BASE_URL}profile.png`}
-          alt={`Portrait of ${personal.name}`}
-          width="100"
-          height="100"
-        />
-        <h1>
-          Hi <span className="wave">👋</span>
-          <br />
-          I’m <span className="name">Jeko Mukbaniani.</span>
-        </h1>
+        <div className="hero-heading">
+          <h1>
+            Hi <span className="wave">👋</span>
+            <br />
+            I’m <span className="name">Jeko Mukbaniani.</span>
+          </h1>
+          <img
+            className="hero-portrait"
+            src={`${import.meta.env.BASE_URL}profile.png`}
+            alt={`Portrait of ${personal.name}`}
+            width="150"
+            height="150"
+          />
+        </div>
         <div className="hero-rule" />
         <div className="hero-role">
           <span className="role-line" />

@@ -325,16 +325,23 @@ summary:focus-visible {
 .location span {
   color: #52667b;
 }
+.hero-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
 .hero-portrait {
   display: block;
-  width: 100px;
-  height: 100px;
+  width: clamp(110px, 14vw, 150px);
+  height: auto;
+  aspect-ratio: 1;
+  flex-shrink: 0;
   object-fit: cover;
   border: 1px solid var(--border-bright);
   border-radius: 50%;
   padding: 4px;
   background: var(--surface);
-  margin-bottom: 24px;
 }
 .hero h1 {
   font-size: clamp(54px, 5.4vw, 78px);
@@ -1053,7 +1060,13 @@ summary:focus-visible {
     min-height: 0;
   }
   .hero h1 {
-    font-size: 38px;
+    font-size: 30px;
+  }
+  .hero-heading {
+    gap: 12px;
+  }
+  .hero-portrait {
+    width: 90px;
   }
   .contact-label,
   .contact-value {
