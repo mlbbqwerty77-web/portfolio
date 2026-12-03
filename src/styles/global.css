@@ -202,9 +202,29 @@ summary:focus-visible {
   padding: 20px 8px 0;
   display: flex;
   gap: 19px;
+  flex-wrap: wrap;
   color: var(--muted);
 }
-.sidebar-social a:hover {
+.sidebar-social button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+.upwork-icon {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1;
+}
+.copy-status {
+  display: block;
+  color: var(--secondary);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+.sidebar-social a:hover,
+.sidebar-social button:hover {
   color: var(--text);
 }
 .sidebar.collapsed {

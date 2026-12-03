@@ -51,7 +51,7 @@ export default function Overview() {
           )}
         </div>
       </div>
-      <a className="scroll-cue" href="#experience">
+      <a className="scroll-cue" href="#about">
         SCROLL TO CONTENT <ArrowDown size={13} />
       </a>
       <div className="hero-index" aria-hidden="true">

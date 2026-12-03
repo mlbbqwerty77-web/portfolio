@@ -1,9 +1,9 @@
 export const personal = {
   name: "Jeko Mukbaniani",
   github: "https://github.com/Apridonidze",
-  email: "",
+  email: "Mlbbqwerty77@gmail.com",
   linkedin: "",
-  upwork: "",
+  upwork: "https://www.upwork.com/freelancers/~01f2be4c0cffec2f74?viewMode=1",
   resume: "",
 };
 export const experience = [

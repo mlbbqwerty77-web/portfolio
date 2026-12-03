@@ -1,3 +1,4 @@
+import { useState } from "react";
 import {
   House,
   BriefcaseBusiness,
@@ -28,6 +29,17 @@ export default function Sidebar({
   open,
   setOpen,
 }) {
+  const [copyStatus, setCopyStatus] = useState("");
+
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(personal.email);
+      setCopyStatus("Email copied to clipboard.");
+    } catch {
+      setCopyStatus("Could not copy email: " + personal.email);
+    }
+  }
+
   return (
     <>
       <button
@@ -106,17 +118,19 @@ export default function Sidebar({
             >
               <Github size={16} />
             </a>
-            {personal.email && (
-              <a href={"mailto:" + personal.email} aria-label="Email">
-                <Mail size={16} />
-              </a>
-            )}
+            <a href={personal.upwork} target="_blank" rel="noreferrer" aria-label="Upwork" title="Upwork">
+              <span className="upwork-icon" aria-hidden="true">up</span>
+            </a>
+            <button type="button" onClick={copyEmail} aria-label="Copy email address" title="Copy email address">
+              <Mail size={16} />
+            </button>
             {personal.linkedin && (
               <a href={personal.linkedin} aria-label="LinkedIn">
                 <Linkedin size={16} />
               </a>
             )}
           </div>
+          <span className="copy-status" role="status">{copyStatus}</span>
         </div>
       </aside>
     </>
