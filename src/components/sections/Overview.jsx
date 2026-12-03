@@ -30,9 +30,14 @@ export default function Overview() {
           />
         </div>
         <div className="hero-rule" />
-        <div className="hero-role">
-          <span className="role-line" />
-          Full-Stack Web Developer
+        <div className="hero-details">
+          <div className="hero-role">
+            <span className="role-line" />
+            Full-Stack Web Developer
+          </div>
+          <div className="availability">
+            <span className="status-dot" /> Available for work
+          </div>
         </div>
         <p className="hero-copy">
           I develop web applications, backend systems, and business automation
@@ -41,6 +46,7 @@ export default function Overview() {
           interfaces, reliable backend services, and practical workflows that
           support their goals from initial development through deployment.
         </p>
+
         <div className="hero-actions">
           {personal.resume ? (
             <a className="resume-button" href={personal.resume} download>

@@ -201,9 +201,19 @@ summary:focus-visible {
   border-top: 1px solid var(--border);
   padding: 20px 8px 0;
   display: flex;
-  gap: 19px;
+  align-items: center;
+  gap: 8px;
   flex-wrap: wrap;
   color: var(--muted);
+}
+.sidebar-social a,
+.sidebar-social button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex: none;
 }
 .sidebar-social button {
   padding: 0;
@@ -256,6 +266,7 @@ summary:focus-visible {
   justify-content: center;
 }
 .sidebar.collapsed .sidebar-social {
+  flex-direction: column;
   justify-content: center;
   padding-left: 0;
   padding-right: 0;
@@ -333,7 +344,7 @@ summary:focus-visible {
 }
 .hero-portrait {
   display: block;
-  width: clamp(110px, 14vw, 150px);
+  width: clamp(150px, 24vw, 260px);
   height: auto;
   aspect-ratio: 1;
   flex-shrink: 0;
@@ -364,6 +375,12 @@ summary:focus-visible {
   width: 100%;
   background: var(--border);
   margin: 35px 0 30px;
+}
+.hero-details {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px 24px;
 }
 .hero-role {
   display: flex;
@@ -797,7 +814,6 @@ summary:focus-visible {
   font-size: 12px;
   border: 1px solid var(--border);
   padding: 9px 12px;
-  margin-bottom: 32px;
 }
 .contact-list {
   border-top: 1px solid var(--border);
@@ -894,6 +910,11 @@ summary:focus-visible {
   .sidebar .sidebar-social {
     justify-content: center;
   }
+  .sidebar .sidebar-social {
+    flex-direction: column;
+    padding-left: 0;
+    padding-right: 0;
+  }
   .main {
     margin-left: 72px;
   }
@@ -953,6 +974,11 @@ summary:focus-visible {
   .sidebar.collapsed .sidebar-location,
   .sidebar.collapsed .sidebar-social {
     justify-content: flex-start;
+  }
+  .sidebar.collapsed .sidebar-social {
+    flex-direction: row;
+    padding-left: 8px;
+    padding-right: 8px;
   }
   .collapse-button {
     display: none;
@@ -1066,7 +1092,7 @@ summary:focus-visible {
     gap: 12px;
   }
   .hero-portrait {
-    width: 90px;
+    width: 120px;
   }
   .contact-label,
   .contact-value {

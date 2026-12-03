@@ -28,9 +28,6 @@ export default function Contact() {
         title="Get in Touch"
         description="I am available for both short-term projects and long-term development contracts, including new application development, existing system improvements, backend development, and automation projects."
       />
-      <div className="availability">
-        <span className="status-dot" /> Available for work
-      </div>
       <div className="contact-list">
         {links.map(([url, label, value, Icon]) => (
           <a
