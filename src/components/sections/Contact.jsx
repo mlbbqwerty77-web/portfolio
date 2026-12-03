@@ -16,7 +16,7 @@ export default function Contact() {
       personal.email,
       Mail,
     ],
-    [personal.github, "GitHub", "github.com/Apridonidze", Github],
+    [personal.github, "GitHub", "github.com/mlbbqwerty77-web", Github],
     [personal.linkedin, "LinkedIn", "Connect on LinkedIn", Linkedin],
     [personal.upwork, "Upwork", "View profile", BriefcaseBusiness],
   ].filter((x) => x[0]);
