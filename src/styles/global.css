@@ -373,7 +373,8 @@ summary:focus-visible {
   flex-wrap: wrap;
   gap: 29px;
 }
-.hero-actions a {
+.hero-actions a,
+.hero-actions button {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -388,6 +389,14 @@ summary:focus-visible {
   border: 1px solid var(--border-bright);
   padding: 12px 15px;
   border-radius: 4px;
+}
+.hero-actions button:disabled {
+  background: transparent;
+  color: var(--muted);
+  cursor: not-allowed;
+}
+.resume-status {
+  font-size: 10px;
 }
 .scroll-cue {
   position: absolute;

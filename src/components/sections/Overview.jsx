@@ -28,13 +28,19 @@ export default function Overview() {
         <p className="hero-copy">
           I develop web applications, backend systems, and business automation
           tools, with experience in SaaS platforms, web scraping, and AI
-          integrations.
+          integrations. I work with businesses and startups to build responsive
+          interfaces, reliable backend services, and practical workflows that
+          support their goals from initial development through deployment.
         </p>
         <div className="hero-actions">
-          {personal.resume && (
+          {personal.resume ? (
             <a className="resume-button" href={personal.resume} download>
               <Download size={16} /> Resume <ArrowUpRight size={15} />
             </a>
+          ) : (
+            <button className="resume-button" type="button" disabled title="Resume coming soon">
+              <Download size={16} /> Resume <span className="resume-status">Coming soon</span>
+            </button>
           )}
           {personal.email && (
             <a href={"mailto:" + personal.email}>
@@ -44,6 +50,11 @@ export default function Overview() {
           <a href={personal.github} target="_blank" rel="noreferrer">
             <Github size={17} /> GitHub <ArrowUpRight size={13} />
           </a>
+          {personal.upwork && (
+            <a href={personal.upwork} target="_blank" rel="noreferrer">
+              <span className="upwork-icon" aria-hidden="true">up</span> Upwork <ArrowUpRight size={13} />
+            </a>
+          )}
           {personal.linkedin && (
             <a href={personal.linkedin} target="_blank" rel="noreferrer">
               <Linkedin size={16} /> LinkedIn <ArrowUpRight size={13} />
