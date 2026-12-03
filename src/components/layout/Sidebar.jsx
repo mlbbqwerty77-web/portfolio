@@ -15,10 +15,10 @@ import {
 import { personal } from "../../data/portfolio";
 export const navigation = [
   ["overview", "Overview", House],
+  ["about", "About", UserRound],
+  ["skills", "Skills", CodeXml],
   ["experience", "Experience", BriefcaseBusiness],
   ["projects", "Projects", FolderKanban],
-  ["skills", "Skills", CodeXml],
-  ["about", "About", UserRound],
   ["contact", "Contact", Send],
 ];
 export default function Sidebar({

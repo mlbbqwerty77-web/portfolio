@@ -16,7 +16,7 @@ import {
 export default function About() {
   return (
     <section id="about" className="content-section">
-      <SectionHeader number="04" label="ABOUT" title="About Me" />
+      <SectionHeader number="01" label="ABOUT" title="About Me" />
       <div className="about-copy">
         <p>
           I am a Full-Stack Web Developer with experience developing SaaS

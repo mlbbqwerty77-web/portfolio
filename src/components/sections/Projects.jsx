@@ -52,7 +52,7 @@ export default function Projects() {
   return (
     <section id="projects" className="content-section">
       <SectionHeader
-        number="02"
+        number="04"
         label="PROJECTS"
         title="Selected Projects"
         description="Applications and systems demonstrating my experience across frontend development, backend engineering, automation, and system architecture."

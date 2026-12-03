@@ -77,10 +77,10 @@ export default function App() {
       <main id="main" className="main">
         <div className="content">
           <Overview />
+          <About />
+          <Skills />
           <Experience />
           <Projects />
-          <Skills />
-          <About />
           <Contact />
         </div>
       </main>
