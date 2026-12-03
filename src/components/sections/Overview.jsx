@@ -49,7 +49,7 @@ export default function Overview() {
 
         <div className="hero-actions">
           {personal.resume ? (
-            <a className="resume-button" href={personal.resume} download>
+            <a className="resume-button" href={personal.resume} target="_blank" rel="noopener noreferrer">
               <Download size={16} /> Resume <ArrowUpRight size={15} />
             </a>
           ) : (

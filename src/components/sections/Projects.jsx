@@ -5,6 +5,9 @@ import {
   UsersRound,
   BookOpen,
   ArrowUpRight,
+  Code2,
+  Car,
+  Image,
 } from "lucide-react";
 import { SectionHeader, Tags } from "../ui/Elements";
 import { projects } from "../../data/portfolio";
@@ -14,6 +17,8 @@ const icons = {
   store: ShoppingBag,
   users: UsersRound,
   book: BookOpen,
+  code: Code2,
+  car: Car,
 };
 function ProjectCard({ project, index }) {
   const Icon = icons[project.icon];
@@ -23,22 +28,33 @@ function ProjectCard({ project, index }) {
         <div className="project-icon">
           <Icon size={20} strokeWidth={1.5} />
         </div>
-        <span className="project-number">0{index + 1} / 05</span>
+        <span className="project-number">{project.featured && <span className="project-featured">Featured · </span>}0{index + 1} / 0{projects.length}</span>
       </div>
+      {project.image ? (
+        <img className="project-image" src={`${import.meta.env.BASE_URL}${project.image}`} alt={`${project.name} screenshot`} loading="lazy" />
+      ) : (
+        <div className="project-image project-image-placeholder" aria-label={`Screenshot placeholder for ${project.name}`}>
+          <Image size={22} aria-hidden="true" />
+          <span>Screenshot placeholder</span>
+        </div>
+      )}
       <div className="project-category">{project.category}</div>
       <h3>{project.name}</h3>
       <p>{project.description}</p>
+      <ul className="project-features">
+        {project.features.map((feature) => <li key={feature}>{feature}</li>)}
+      </ul>
       <div className="project-bottom">
         <Tags items={project.technologies} />
         {(project.github || project.live) && (
           <div className="project-links">
             {project.github && (
-              <a href={project.github}>
+              <a href={project.github} target="_blank" rel="noopener noreferrer">
                 GitHub <ArrowUpRight size={14} />
               </a>
             )}
             {project.live && (
-              <a href={project.live}>
+              <a href={project.live} target="_blank" rel="noopener noreferrer">
                 Live demo <ArrowUpRight size={14} />
               </a>
             )}
@@ -55,7 +71,7 @@ export default function Projects() {
         number="05"
         label="PROJECTS"
         title="Selected Projects"
-        description="New projects will be added here soon."
+        description="A selection of personal projects exploring web development and interactive interfaces."
       />
       <div className="project-grid">
         {projects.map((project, i) => (

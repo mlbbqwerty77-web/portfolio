@@ -4,7 +4,7 @@ export const personal = {
   email: "Mlbbqwerty77@gmail.com",
   linkedin: "",
   upwork: "https://www.upwork.com/freelancers/~01f2be4c0cffec2f74?viewMode=1",
-  resume: "",
+  resume: `${import.meta.env.BASE_URL}resume/Jeko_Mukbaniani_Resume.pdf`,
 };
 export const experience = [
   {
@@ -41,7 +41,39 @@ export const experience = [
     ],
   },
 ];
-export const projects = [];
+export const projects = [
+  {
+    name: "CodeSpace — Online Code Editor",
+    category: "Full-Stack Development",
+    description: "A browser-based editor with live previews, a sandboxed console, local drafts, authentication, and a project management API.",
+    features: ["Monaco HTML, CSS, and JavaScript editors", "Responsive previews and debugging console", "Local drafts and ZIP export", "Public project discovery and tested REST API"],
+    technologies: ["React", "TypeScript", "Vite", "Node.js", "Express.js", "MongoDB", "Mongoose", "Monaco Editor", "JWT", "Zod", "Vitest"],
+    icon: "code",
+    image: "images/codespace.png",
+    featured: true,
+    github: "https://github.com/mlbbqwerty77-web/codespace--online-code-editor",
+  },
+  {
+    name: "Apex Motors — Automotive Inventory Website",
+    category: "Frontend Development",
+    description: "A responsive luxury vehicle catalog with filtering, image galleries, multi-currency pricing, and a test-drive reservation interface.",
+    features: ["Searchable vehicle catalog and filters", "Vehicle galleries and currency display", "Test-drive reservation interface"],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Tailwind CSS"],
+    icon: "car",
+    image: "images/apex motors.png",
+    github: "https://github.com/mlbbqwerty77-web/Automotive-Inventory-Website",
+  },
+  {
+    name: "VIP Shop — Technology Storefront",
+    category: "Frontend Development",
+    description: "A responsive technology storefront for browsing and comparing computers and laptops, with product search and category filters.",
+    features: ["Technology product catalog", "Search and category filters", "Product details and comparison"],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Tailwind CSS"],
+    icon: "store",
+    image: "images/vip shop.png",
+    github: "https://github.com/mlbbqwerty77-web/VIP-Shop",
+  },
+];
 export const skills = [
   [
     "Frontend",
