@@ -52,7 +52,7 @@ export default function Projects() {
   return (
     <section id="projects" className="content-section">
       <SectionHeader
-        number="04"
+        number="05"
         label="PROJECTS"
         title="Selected Projects"
         description="New projects will be added here soon."

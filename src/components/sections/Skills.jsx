@@ -24,7 +24,7 @@ export default function Skills() {
   return (
     <section id="skills" className="content-section">
       <SectionHeader
-        number="02"
+        number="03"
         label="SKILLS"
         title="Technical Skills"
         description="Technologies and tools I use to develop, maintain, and deploy web applications and backend systems."

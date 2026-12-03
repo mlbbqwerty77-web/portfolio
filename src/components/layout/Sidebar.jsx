@@ -1,6 +1,7 @@
 import { useState } from "react";
 import {
   House,
+  GraduationCap,
   BriefcaseBusiness,
   FolderKanban,
   CodeXml,
@@ -17,6 +18,7 @@ import { personal } from "../../data/portfolio";
 export const navigation = [
   ["overview", "Overview", House],
   ["about", "About", UserRound],
+  ["background", "Background", GraduationCap],
   ["skills", "Skills", CodeXml],
   ["experience", "Experience", BriefcaseBusiness],
   ["projects", "Projects", FolderKanban],

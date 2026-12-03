@@ -28,7 +28,7 @@ export default function Experience() {
   return (
     <section id="experience" className="content-section">
       <SectionHeader
-        number="03"
+        number="04"
         label="EXPERIENCE"
         title="Professional Experience"
         description="Experience developing full-stack applications, backend infrastructure, data processing systems, and business automation tools."

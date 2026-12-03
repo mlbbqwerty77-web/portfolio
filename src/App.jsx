@@ -6,6 +6,7 @@ import Experience from "./components/sections/Experience";
 import Projects from "./components/sections/Projects";
 import Skills from "./components/sections/Skills";
 import About from "./components/sections/About";
+import Background from "./components/sections/Background";
 import Contact from "./components/sections/Contact";
 import { useLocalStorage } from "./hooks/useLocalStorage";
 export default function App() {
@@ -78,6 +79,7 @@ export default function App() {
         <div className="content">
           <Overview />
           <About />
+          <Background />
           <Skills />
           <Experience />
           <Projects />

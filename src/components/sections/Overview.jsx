@@ -55,7 +55,7 @@ export default function Overview() {
         SCROLL TO CONTENT <ArrowDown size={13} />
       </a>
       <div className="hero-index" aria-hidden="true">
-        01 <span>/</span> 06
+        01 <span>/</span> 07
       </div>
     </section>
   );

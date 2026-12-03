@@ -23,7 +23,7 @@ export default function Contact() {
   return (
     <section id="contact" className="content-section contact-section">
       <SectionHeader
-        number="05"
+        number="06"
         label="CONTACT"
         title="Get in Touch"
         description="I am available for both short-term projects and long-term development contracts, including new application development, existing system improvements, backend development, and automation projects."
